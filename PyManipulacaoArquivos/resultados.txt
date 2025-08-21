@@ -1,0 +1,4 @@
+Soma: 70
+Subtra��o: 30
+Multiplica��o: 1000
+Divis�o: 2.5
